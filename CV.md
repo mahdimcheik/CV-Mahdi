@@ -10,50 +10,55 @@
 
 ## 🎯 Profil
 
-Développeur fullstack, spécialisé dans la conception d’API REST hautes performances en **.NET 8 / 6 (Web API)** et d’interfaces riches en **Angular 16+ (standalone components, signals, RxJS avancé)**. Solide expérience en **WPF** pour des applications desktop maintenables. Focus sur architecture propre (Clean Architecture), performance, sécurité (auth/JWT/cookies, rate limiting), automatisation CI/CD (Docker) et qualité du code. Motivé pour apporter une forte valeur produit dans une équipe orientée delivery et amélioration continue.
+Développeur full stack spécialisé dans la conception d’API REST hautes performances en **.NET 6 à 8 (Web API)** et d’interfaces modernes en **Angular 16 à 19** (standalone components, signals, RxJS avancé). Solide expérience en **WPF** pour des applications desktop maintenables. Focalisé sur l’architecture propre (Clean Architecture), la performance, la sécurité (auth/JWT/cookies, rate limiting), l’automatisation CI/CD (Docker, GitHub Actions) et la qualité du code. Motivé pour apporter une forte valeur produit au sein d’une équipe orientée delivery et amélioration continue.
 
 ---
 
 ## 🛠 Compétences
 
 - **Langages** : C#, TypeScript, SQL, C++
-- **Frameworks** : .NET 8.0 - 6.0, Angular 16+, ExpressJS, ReactJS 16
-- **DevOps** : Docker, GitHub Actions, CI/CD
-- **Bases de données et outils** : SQL, Postgres, MySQL
+- **Frameworks / Front & Back** : .NET 6 → 8 (Web API), Angular 16–19, Express.js, React 16+
+- **DevOps** : Docker, GitHub Actions (CI/CD)
+- **Bases de données** : SQL Server, PostgreSQL, MySQL
 - **Méthodologies** : Agile (Scrum)
 
 ---
 
 ## 💼 Expérience
 
-### 🚀 Développeur Fullstack – _Beecoming 06 32 06 01 35_ (Aout 2024 - Novembre 2025)
+### 🚀 Développeur Fullstack – _Beecoming_ (Août 2024 – Présent)
 
 - Développement d’applications web en **.NET 8 + Angular 19**
-- Développement d’applications native en **.NET WPF**
-- Optimisation des performances (+30% sur temps de réponse API)
+- Développement d’applications natives en **WPF** (planning et gestion de production pour GDP Montendre)
+- Optimisation des performances (réduction des temps de réponse des API sur projets existants)
 
 ### 🛠 Développeur Fullstack – _Client particulier_ (2025)
 
-- Développement en **.Net et Angular**
-- Deploiment sur hostinger **[www.skill-hive.fr](https://www.skill-hive.fr)**
-- Deploiment de test **[test.skill-hive.fr](https://test.skill-hive.fr)**
+- Développement en **.NET 8 et Angular 19**
+- Déploiement production : **[www.skill-hive.fr](https://www.skill-hive.fr)**
+- Déploiement de test : **[test.skill-hive.fr](https://test.skill-hive.fr)**
+- Fonctionnalités : gestion des utilisateurs, sécurité, réservation, paiement Stripe, génération automatisée des factures
 
 ---
 
 ## 🎓 Formation
 
-- **Master Informatique** – Université de Paris (2018)
-- **Certification Azure Developer Associate** (2022)
+- **Développeur Web & Web Mobile (DWWM)** – Wild Code School (5 mois, 2023)
+- **POEC Java / Angular** – Wild Code School (3 mois, 2024)
+- **Alternance Java / Angular** – Simplon (15 mois, 2024–2025)
 
 ---
 
 ## 📌 Projets
 
-- **[OpenSourceLib](#)** : bibliothèque open source en C# (500+ ⭐ GitHub)
-- **Dashboard DevOps** : outil interne pour monitorer les pipelines CI/CD
+- **[Skill Hive](https://www.skill-hive.fr)** : plateforme de réservation de cours particuliers (Angular 19, .NET 8.0, PostgreSQL)
+- **[Inspire](#)** : plateforme interne de soutien scolaire gratuit pour la Wild Code School (Angular 17, Java 21, MySQL)
 
 ---
 
-<div style="text-align:center; font-size:0.9em; margin-top:20px">
-📄 CV généré en Markdown → PDF  
-</div>
+## 🧰 Outils de développement
+
+- Bases de données : PgAdmin, DBeaver
+- Tests Web : Postman, Swagger UI
+- Gestion de versions : Git, GitKraken
+- Gestion de projet : Jira, Trello
