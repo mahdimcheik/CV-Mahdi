@@ -30,5 +30,5 @@ span.sub-section {
 }
 a.link {
   color: var(--link-color);
-  text-decoration: none;
+  text-decoration: underline;
 }

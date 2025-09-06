@@ -20,19 +20,21 @@ Développeur full stack spécialisé dans la conception d’API REST hautes perf
 
 ### <span class="section">💼 Expériences et projets</span>
 
-#### <span class="sub-section">🚀 Développeur Fullstack (Alternance) – _Beecoming_ (Août 2024 – Présent)</span>
+- #### <span class="sub-section">🚀 Développeur Fullstack (Alternance) – _Beecoming_ (Août 2024 – Présent)</span>
 
-- Développement d’applications web en **.NET 8 + Angular 19** (projet générique de gestion de missions, d'équipes et suivi client )
-- Développement d’applications natives en **WPF** (planning et consultation de production )
-- Optimisation des performances (réduction des temps de réponse des API sur projets existants)
+  - Développement d’applications web en **.NET 8 + Angular 19** (projet générique de gestion de missions, d'équipes et suivi client )
+  - Développement d’applications natives en **WPF** (planning et consultation de production )
+  - Optimisation des performances (réduction des temps de réponse des API sur projets existants)
 
-#### <span class="sub-section">🛠 Développeur Fullstack – _Client particulier(skill-hive)_ <a class="link" href="https://github.com/mahdimcheik/template-angular-19-dashboard">client</a>, <a class="link" href="https://github.com/mahdimcheik/TerminalApi">serveur</a> (2025)</span>
+- #### <span class="sub-section">🛠 Développeur Fullstack – _Client particulier(skill-hive)_ <a class="link" href="https://github.com/mahdimcheik/template-angular-19-dashboard">client</a>, <a class="link" href="https://github.com/mahdimcheik/TerminalApi">serveur</a> (2025)</span>
 
-- Développement en **.NET 8 et Angular 19**
-- Déploiement : production **[www.skill-hive.fr](https://www.skill-hive.fr)**, test **[test.skill-hive.fr](https://test.skill-hive.fr)**
-- Fonctionnalités : gestion des utilisateurs, sécurité, réservation, paiement Stripe, génération automatisée des factures
+  - Développement en **.NET 8 et Angular 19**
+  - Déploiement : production **<a class="link" href="https://www.skill-hive.fr">skill-hive.fr</a>, test **<a class="link" href="https://www.skill-hive.fr">test.skill-hive.fr</a>\*\*
+  - Fonctionnalités : gestion des utilisateurs, sécurité, réservation, paiement Stripe, génération automatisée des factures
 
-#### <span class="sub-section">**📦 Inspire <a class="link" href="https://github.com/mahdimcheik/inspire-for-wild-code-school">client</a>, <a class="link" href="https://github.com/mahdimcheik/inspire-back">serveur</a>**</span> : plateforme de mentorat pour la Wild Code School (Angular 17, Java 21)
+- #### <span class="sub-section">**📦 Inspire <a class="link" href="https://github.com/mahdimcheik/inspire-for-wild-code-school">client</a>, <a class="link" href="https://github.com/mahdimcheik/inspire-back">serveur</a>**</span> :
+
+  - plateforme de mentorat pour la Wild Code School (Angular 17, Java 21)
 
 ### <span class="section">🎓 Formation</span>
 
