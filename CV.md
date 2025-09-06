@@ -31,7 +31,7 @@ Développeur full stack spécialisé dans la conception d’API REST hautes perf
   - Déploiement : production **<a class="link" href="https://www.skill-hive.fr">skill-hive.fr</a>**, test **<a class="link" href="https://www.skill-hive.fr">test.skill-hive.fr</a>**
   - Fonctionnalités : gestion des utilisateurs, sécurité, réservation, paiement Stripe, génération automatisée des factures
 
-- #### <span class="sub-section">**📦 Inspire <a class="link" href="https://github.com/mahdimcheik/inspire-for-wild-code-school">client</a>, <a class="link" href="https://github.com/mahdimcheik/inspire-back">serveur</a>**</span> :
+- #### <span class="sub-section">**📦 Inspire (projet de formation 2024) <a class="link" href="https://github.com/mahdimcheik/inspire-for-wild-code-school">client</a>, <a class="link" href="https://github.com/mahdimcheik/inspire-back">serveur</a>**</span> :
 
   - plateforme de mentorat pour la Wild Code School (Angular 17, Java 21)
 
