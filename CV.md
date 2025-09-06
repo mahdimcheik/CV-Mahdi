@@ -32,11 +32,11 @@ Développeur fullstack, spécialisé dans la conception d’API REST hautes perf
 - Développement d’applications native en **.NET WPF**
 - Optimisation des performances (+30% sur temps de réponse API)
 
-### 🛠 Ingénieur Logiciel – _Entreprise Y_ (2018 - 2021)
+### 🛠 Développeur Fullstack – _Client particulier_ (2025)
 
-- Création d’outils internes en **C# et WPF**
-- Migration d’applications legacy vers **.NET Core**
-- Formation de juniors à l’architecture logicielle
+- Développement en **.Net et Angular**
+- Deploiment sur hostinger **[www.skill-hive.fr](https://www.skill-hive.fr)**
+- Deploiment de test **[test.skill-hive.fr](https://test.skill-hive.fr)**
 
 ---
 
