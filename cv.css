@@ -2,10 +2,10 @@
   margin: 5mm 5mm 5mm 5mm;
 }
 :root {
-  --title-color-1: #005b99;
-  --title-color-2: #007acc;
-  --title-color-3: #0099cc;
-  --link-color: #005b99;
+  --title-color-1: #a73f03;
+  --title-color-2: #c05701;
+  --title-color-3: #a16a02;
+  --link-color: #64540a;
   --secondary-color: #333;
 }
 body {
@@ -32,3 +32,12 @@ a.link {
   color: var(--link-color);
   text-decoration: underline;
 }
+
+/* blue */
+/* :root {
+  --title-color-1: #005b99;
+  --title-color-2: #007acc;
+  --title-color-3: #0099cc;
+  --link-color: #005b99;
+  --secondary-color: #333;
+} */

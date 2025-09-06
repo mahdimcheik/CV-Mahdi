@@ -12,8 +12,8 @@ Développeur full stack spécialisé dans la conception d’API REST hautes perf
 
 ### <span class="section">🛠 Compétences</span>
 
-- **Langages** : C#, TypeScript, SQL, C++
-- **Frameworks / Front & Back** : .NET 6 → 8 (Web API), Angular 16–19, Express.js, React 16+
+- **Langages** : C#, TypeScript, SQL, Java, C++ 11
+- **Frameworks / Front & Back** : .NET 6 → 8 (Web API), .Net WPF, Angular 16–19, Express.js, React 16
 - **DevOps** : Docker, GitHub Actions (CI/CD)
 - **Bases de données** : SQL Server, PostgreSQL, MySQL
 
