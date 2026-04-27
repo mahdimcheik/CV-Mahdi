@@ -16,7 +16,7 @@ Développeur full stack spécialisé dans la conception d’API REST hautes perf
 - **Frameworks / Front & Back** : .NET 6 → 10 (Web API), .Net WPF, Angular 16–21, Express.js, React 16
 - **DevOps** : Docker, GitHub Actions (CI/CD)
 - **Bases de données** : SQL Server, PostgreSQL, MySQL
-- **Outils IA** : Claude code, Copilot, n8n(en cours)
+- **Outils IA** : Claude code, Copilot, n8n (en cours)
 
 ### <span class="section">💼 Expériences et projets</span>
 
@@ -25,7 +25,7 @@ Développeur full stack spécialisé dans la conception d’API REST hautes perf
   - Développement d’applications natives en **WPF** (planning et consultation de production )
   - Optimisation des performances (réduction des temps de réponse des API sur projets existants)
 
-- #### <span class="sub-section">🛠 Développeur Fullstack <a class="link" href="https://bonprof.fr">bonprof.fr</a> _ <a class="link" href="https://github.com/mahdimcheik/BonProf">client</a>, <a class="link" href="https://github.com/mahdimcheik/BonProfAPI">serveur</a> _ (version de developpement en ligne)</span>
+- #### <span class="sub-section">🛠 Développeur Fullstack <a class="link" href="https://bonprof.fr">bonprof.fr</a> _ <a class="link" href="https://github.com/mahdimcheik/BonProf">client</a>, <a class="link" href="https://github.com/mahdimcheik/BonProfAPI">serveur</a> _ (version de développement en ligne)</span>
   - Développement en **.NET 8 et Angular 19**
   - Déploiement : serveur local
   - Fonctionnalités : gestion des utilisateurs, sécurité, réservation, paiement Stripe (en cours), génération automatisée des factures (en cours)
@@ -46,6 +46,6 @@ Développeur full stack spécialisé dans la conception d’API REST hautes perf
   **Gestion de versions** : Git, GitKraken.
   **Gestion de projet** : Jira, Trello.
   **Méthodologies** : Agile (Scrum).<br/>
-- **Francais** : Courant.
-  **Angalis** : avancé.
+- **Français** : Courant.
+  **Anglais** : avancé.
   **Arabe** : Maternelle.
