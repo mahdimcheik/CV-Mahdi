@@ -1,13 +1,22 @@
 @page {
   margin: 5mm 5mm 0 5mm;
 }
+/* blue */
 :root {
+  --title-color-1: #005b99;
+  --title-color-2: #007acc;
+  --title-color-3: #0099cc;
+  --link-color: #005b99;
+  --secondary-color: #333;
+}
+/* rouge  */
+/* :root {
   --title-color-1: #a73f03;
   --title-color-2: #c05701;
   --title-color-3: #a16a02;
   --link-color: #64540a;
   --secondary-color: #333;
-}
+} */
 body {
   font-family: "Arial", sans-serif;
   font-size: 12pt;
@@ -19,7 +28,7 @@ h2 {
   color: var(--title-color-1);
   border-bottom: 1px solid #ddd;
   padding-bottom: 4px;
-  margin-top: 28px;
+  margin-top: 20px;
   letter-spacing: 0.5px;
 }
 span.section {
@@ -32,12 +41,3 @@ a.link {
   color: var(--link-color);
   text-decoration: underline;
 }
-
-/* blue */
-/* :root {
-  --title-color-1: #005b99;
-  --title-color-2: #007acc;
-  --title-color-3: #0099cc;
-  --link-color: #005b99;
-  --secondary-color: #333;
-} */
