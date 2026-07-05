@@ -41,3 +41,10 @@ a.link {
   color: var(--link-color);
   text-decoration: underline;
 }
+
+@media (prefers-color-scheme: dark) {
+  a.link {
+    color: red;
+    text-decoration: underline;
+  }
+}

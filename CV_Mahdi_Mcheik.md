@@ -4,7 +4,7 @@
  Mahdi Mcheik, Développeur Fullstack
 </h2>
 
-📍 Bordeaux, France | ✉️ mahdi.mcheik@hotmail.fr | &#128241; 06 50 31 77 83 | <a class="link" href="https://github.com/mahdimcheik">github/mahdimcheik</a>
+📍 Bordeaux, France | ✉️ mahdi.mcheik@hotmail.fr | &#128241; 06 50 31 77 83 | <a class="link" href="https://github.com/mahdimcheik">github/mahdimcheik</a> | Permis B
 
 </div>
 
@@ -12,26 +12,26 @@ Développeur full stack spécialisé dans la conception d’API REST hautes perf
 
 ### <span class="section">🛠 Compétences</span>
 
-- **Langages** : C#, TypeScript, SQL, Java, C++ 11
-- **Frameworks / Front & Back** : .NET 6+ (Web API), .Net WPF, Angular 16+, Express, React 16
+- **Langages** : C#, TypeScript, SQL, Java
+- **Frameworks / Front & Back** : .NET 6-10 (Web API), .Net WPF, Angular 16-21, Express, React 16
 - **DevOps** : Docker, GitHub Actions (CI/CD)
 - **Bases de données** : SQL Server, PostgreSQL, MySQL
 - **Outils IA** : Claude code, Copilot, n8n (en cours)
 
 ### <span class="section">💼 Expériences et projets</span>
 
-- #### <span class="sub-section">🚀 Développeur Fullstack (Alternance) – _<a class="link" href="https://beecoming.fr/">Beecoming</a>_ (Août 2024 – Présent)</span>
+- #### <span class="sub-section">🚀 Développeur Fullstack (Alternance) – _<a class="link" href="https://beecoming.fr/">Beecoming</a>_ (2024 – 2025)</span>
   - Développement d’applications web en **.NET 8 + Angular 19** (projet générique de gestion de missions, d'équipes et suivi client )
   - Développement d’applications natives en **WPF** (planning et consultation de production )
   - Optimisation des performances (réduction des temps de réponse des API sur projets existants)
 
-- #### <span class="sub-section">🛠 Développeur Fullstack <a class="link" href="https://bonprof.fr">bonprof.fr</a> _ <a class="link" href="https://github.com/mahdimcheik/BonProf">client</a>, <a class="link" href="https://github.com/mahdimcheik/BonProfAPI">serveur</a> _ (version de développement en ligne)</span>
-  - Développement en **.NET 8 et Angular 19**
-  - Déploiement : serveur local
-  - Fonctionnalités : gestion des utilisateurs, sécurité, réservation, paiement Stripe (en cours), génération automatisée des factures (en cours)
-
-- #### <span class="sub-section">**📦 Inspire (projet de formation 2024) <a class="link" href="https://github.com/mahdimcheik/inspire-for-wild-code-school">client</a>, <a class="link" href="https://github.com/mahdimcheik/inspire-back">serveur</a>**</span> :
-  - plateforme de mentorat pour la Wild Code School (Angular 17, Java 21)
+- #### <span class="sub-section">🛠 Développeur Fullstack <a class="link" href="https://bonprof.fr">bonprof.fr</a>, (projet personnel)
+  Plateforme marketplace mettant en relation des **élèves** et des **profs**, avec réservation de créneaux, paiement via Stripe (separate charges) et versement
+  différé aux profs via Stripe Connect et litige. Application en développement actif.
+  - Développement en **.NET 8, Angular 20 et Postgres**
+  - Déploiement : serveur local via Docker et GitHub Actions, Pipeline CD en place, CI prévu
+  - Fonctionnalités : gestion des utilisateurs, sécurité, réservation, paiement via Stripe Connect, génération automatisée des factures, gestion des litiges.
+  - Application mobile (Ionic/Capacitor) prévue prochainement
 
 ### <span class="section">🎓 Formation</span>
 
