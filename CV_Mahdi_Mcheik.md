@@ -25,7 +25,7 @@ Développeur full stack spécialisé dans la conception d’API REST hautes perf
   - Développement d’applications natives en **WPF** (planning et consultation de production )
   - Optimisation des performances (réduction des temps de réponse des API)
 
-- #### <span class="sub-section">🛠 Développeur Fullstack <a class="link" href="https://bonprof.fr">bonprof.fr</a>, (projet personnel EN développement actif)
+- #### <span class="sub-section">🛠 Développeur Fullstack <a class="link" href="https://bonprof.fr">bonprof.fr</a>, (projet personnel en développement actif, privé)
   Plateforme marketplace mettant en relation des **élèves** et des **profs**, avec réservation de créneaux, paiement via Stripe et versement
   différé aux profs via Stripe Connect et litige.
   - Développement en **.NET 8, Angular 20 et Postgres**
