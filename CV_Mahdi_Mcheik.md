@@ -23,7 +23,7 @@ Développeur full stack spécialisé dans la conception d’API REST hautes perf
 - #### <span class="sub-section">🚀 Développeur Fullstack (Alternance) – _<a class="link" href="https://beecoming.fr/">Beecoming</a>_ (2024 – 2025)</span>
   - Développement d’applications web en **.NET 8 + Angular 19** (projet générique de gestion de missions, d'équipes et suivi client )
   - Développement d’applications natives en **WPF** (planning et consultation de production )
-  - Optimisation des performances (réduction des temps de réponse des API sur projets existants)
+  - Optimisation des performances (réduction des temps de réponse des API)
 
 - #### <span class="sub-section">🛠 Développeur Fullstack <a class="link" href="https://bonprof.fr">bonprof.fr</a>, (projet personnel EN développement actif)
   Plateforme marketplace mettant en relation des **élèves** et des **profs**, avec réservation de créneaux, paiement via Stripe et versement
