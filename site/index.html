@@ -19,6 +19,9 @@
     <meta property="og:locale" content="fr_FR" />
     <meta name="twitter:card" content="summary" />
 
+    <meta name="theme-color" content="#edeef0" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#111318" media="(prefers-color-scheme: dark)" />
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -26,14 +29,34 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
+
+    <!-- Avant peinture : sans JS le menu reste déplié, donc jamais piégé derrière
+         un bouton qui ne répond pas. Le thème est résolu ici, avant le premier
+         rendu — sinon la page clignote en clair avant de basculer.
+         Si localStorage lève (contexte cloisonné), on ne pose pas l'attribut :
+         le CSS retombe alors sur prefers-color-scheme. -->
+    <script>
+      document.documentElement.classList.add("js");
+      try {
+        const saved = localStorage.getItem("theme");
+        document.documentElement.dataset.theme =
+          saved === "dark" || saved === "light"
+            ? saved
+            : matchMedia("(prefers-color-scheme: dark)").matches
+              ? "dark"
+              : "light";
+      } catch {}
+    </script>
+    <script src="script.js" defer></script>
   </head>
 
   <body>
     <a class="skip" href="#contenu">Aller au contenu</a>
 
-    <header class="masthead">
+    <header class="masthead" data-open="false">
       <span class="masthead-name">Mahdi Mcheik</span>
-      <nav aria-label="Sections">
+
+      <nav id="menu" class="masthead-menu" aria-label="Sections">
         <ul class="masthead-nav">
           <li><a href="#competences">Compétences</a></li>
           <li><a href="#experiences">Expériences</a></li>
@@ -41,6 +64,44 @@
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
+
+      <!-- Le menu précède les boutons dans le DOM : sur écran large la nav se
+           lit avant eux, sur écran étroit `order` la renvoie sous la ligne. -->
+      <div class="masthead-tools">
+        <button class="theme-toggle" type="button" aria-label="Passer en thème sombre">
+          <!-- On montre la cible du clic, pas l'état courant. -->
+          <svg class="icon icon-moon" viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+            <path d="M15.9 12.7A6.6 6.6 0 0 1 7.3 4.1 6.6 6.6 0 1 0 15.9 12.7Z" />
+          </svg>
+          <svg class="icon icon-sun" viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+            <circle cx="10" cy="10" r="3.6" />
+            <g>
+              <path d="M10 4.4V2.4" />
+              <path d="M10 15.6v2" />
+              <path d="M15.6 10h2" />
+              <path d="M4.4 10h-2" />
+              <path d="M13.96 6.04 15.37 4.63" />
+              <path d="M6.04 13.96 4.63 15.37" />
+              <path d="M13.96 13.96 15.37 15.37" />
+              <path d="M6.04 6.04 4.63 4.63" />
+            </g>
+          </svg>
+        </button>
+
+        <button
+          class="burger"
+          type="button"
+          aria-expanded="false"
+          aria-controls="menu"
+          aria-label="Ouvrir le menu"
+        >
+          <span class="burger-lines" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+      </div>
     </header>
 
     <main id="contenu">

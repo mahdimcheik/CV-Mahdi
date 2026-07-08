@@ -4,6 +4,8 @@
    ───────────────────────────────────────────────────────────────────────── */
 
 :root {
+  color-scheme: light;
+
   /* Plaque photographique : gris froid, jamais crème. */
   --plate: #edeef0;
   --plate-deep: #e3e5e9;
@@ -13,6 +15,10 @@
   --trace: #0a5c9e;
   --event: #c6316b; /* deux usages sur toute la page. Pas trois. */
 
+  --on-trace: #fff; /* texte posé sur --trace */
+  --noise: 0.28; /* coups non reconstruits : présents, pas lisibles */
+  --halo: 18%; /* auréole du point d'origine */
+
   --display: "IBM Plex Sans Condensed", "Arial Narrow", sans-serif;
   --body: "IBM Plex Sans", system-ui, sans-serif;
   --mono: "IBM Plex Mono", ui-monospace, monospace;
@@ -20,6 +26,56 @@
   --measure: 60ch;
   --gutter: clamp(1.25rem, 5vw, 5rem);
   --rule: 1px solid var(--hairline);
+
+  /* Largeur maximale de la colonne de contenu. */
+  --page: 1480px;
+
+  /* Marge de chaque bande pleine largeur : la gouttière tant que l'écran est
+     étroit, puis ce qu'il faut pour centrer une colonne de --page. Les filets
+     continuent de traverser l'écran de bord à bord ; seul le contenu est bridé. */
+  --edge: max(var(--gutter), (100% - var(--page)) / 2);
+}
+
+/* ── Thème sombre ────────────────────────────────────────────────────────────
+   Non pas la plaque inversée, mais l'écran de contrôle : le fond s'éteint, les
+   traces s'allument. Le bleu et le magenta remontent en luminosité — sur fond
+   noir, les teintes de la plaque perdraient tout contraste.
+
+   Le script d'en-tête pose toujours `data-theme`. Le bloc `:not([data-theme])`
+   ne sert donc qu'au cas sans JS, où le bouton est de toute façon masqué. */
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --plate: #111318;
+  --plate-deep: #191c23;
+  --ink: #e9ebef;
+  --graphite: #949cab;
+  --hairline: #2a2e37;
+  --trace: #5fa8dd;
+  --event: #e8578f;
+
+  --on-trace: #0d1117;
+  --noise: 0.45;
+  --halo: 28%;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    color-scheme: dark;
+
+    --plate: #111318;
+    --plate-deep: #191c23;
+    --ink: #e9ebef;
+    --graphite: #949cab;
+    --hairline: #2a2e37;
+    --trace: #5fa8dd;
+    --event: #e8578f;
+
+    --on-trace: #0d1117;
+    --noise: 0.45;
+    --halo: 28%;
+  }
 }
 
 *,
@@ -81,7 +137,9 @@ p {
 }
 
 a:focus-visible,
-.btn:focus-visible {
+.btn:focus-visible,
+.burger:focus-visible,
+.theme-toggle:focus-visible {
   outline: 2px solid var(--trace);
   outline-offset: 3px;
   border-radius: 1px;
@@ -107,9 +165,9 @@ a:focus-visible,
   display: flex;
   flex-wrap: wrap;
   gap: 1rem 2rem;
-  align-items: baseline;
+  align-items: center;
   justify-content: space-between;
-  padding: 1.75rem var(--gutter);
+  padding: 1.75rem var(--edge);
   border-bottom: var(--rule);
 }
 
@@ -118,6 +176,15 @@ a:focus-visible,
   text-transform: uppercase;
   letter-spacing: 0.16em;
   color: var(--ink);
+  margin-right: auto; /* nav et boutons restent groupés à droite */
+}
+
+.masthead-tools {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  /* Absorbe le padding des cibles tactiles sans décaler l'alignement. */
+  margin: -0.75rem -0.75rem -0.75rem 0;
 }
 
 .masthead-nav {
@@ -130,6 +197,7 @@ a:focus-visible,
 }
 
 .masthead-nav a {
+  display: block;
   font: 400 0.875rem/1 var(--body);
   color: var(--graphite);
   text-decoration: none;
@@ -142,6 +210,147 @@ a:focus-visible,
   border-bottom-color: var(--ink);
 }
 
+/* ── Bouton burger ───────────────────────────────────────────────────────────
+   Trois filets, à l'image des lignes de la page. Il n'apparaît que sur écran
+   étroit, et seulement si le JS a pu s'exécuter. */
+
+.burger,
+.theme-toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 44px; /* cible tactile */
+  height: 44px;
+  padding: 0;
+  background: none;
+  border: 1px solid transparent;
+  color: var(--ink);
+  cursor: pointer;
+}
+
+/* Sans JS, rien à persister : un bouton qui oublie son état ne vaut pas mieux
+   qu'un bouton absent. Le média `prefers-color-scheme` prend le relais. */
+html.js .theme-toggle {
+  display: inline-flex;
+}
+
+.theme-toggle .icon {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.25; /* le trait des traces */
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.theme-toggle .icon-sun,
+:root[data-theme="dark"] .theme-toggle .icon-moon {
+  display: none;
+}
+
+:root[data-theme="dark"] .theme-toggle .icon-sun {
+  display: block;
+}
+
+.theme-toggle:hover {
+  color: var(--trace);
+}
+
+.burger-lines {
+  position: relative;
+  display: block;
+  width: 20px;
+  height: 12px;
+}
+
+.burger-lines span {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 1.5px;
+  background: currentColor;
+  transition:
+    transform 0.2s ease,
+    opacity 0.15s ease;
+}
+
+.burger-lines span:nth-child(1) {
+  top: 0;
+}
+
+.burger-lines span:nth-child(2) {
+  top: 5.25px;
+}
+
+.burger-lines span:nth-child(3) {
+  top: 10.5px;
+}
+
+/* Les filets se croisent : le bouton dit ce qu'il fait maintenant. */
+.masthead[data-open="true"] .burger-lines span:nth-child(1) {
+  transform: translateY(5.25px) rotate(45deg);
+}
+
+.masthead[data-open="true"] .burger-lines span:nth-child(2) {
+  opacity: 0;
+}
+
+.masthead[data-open="true"] .burger-lines span:nth-child(3) {
+  transform: translateY(-5.25px) rotate(-45deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .burger-lines span {
+    transition: none;
+  }
+}
+
+/* ── Masthead, écran étroit ──────────────────────────────────────────────── */
+
+@media (max-width: 720px) {
+  html.js .burger {
+    display: inline-flex;
+  }
+
+  /* order + flex-basis 100% : le menu repasse sous la ligne nom + boutons,
+     alors qu'il les précède dans le DOM. Vaut aussi sans JS, où le menu
+     déplié occupe simplement la seconde ligne. */
+  .masthead-menu {
+    order: 1;
+    flex-basis: 100%;
+  }
+
+  html.js .masthead-menu {
+    display: none;
+  }
+
+  html.js .masthead[data-open="true"] .masthead-menu {
+    display: block;
+  }
+
+  .masthead-nav {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  /* Des lignes pleine largeur, comme les listes de définitions plus bas. */
+  .masthead-nav a,
+  .masthead-nav a:hover {
+    padding: 0.875rem 0;
+    border-bottom: var(--rule);
+  }
+
+  .masthead-nav li:last-child a,
+  .masthead-nav li:last-child a:hover {
+    border-bottom: 0;
+  }
+
+  .masthead-nav a:hover {
+    color: var(--ink);
+  }
+}
+
 /* ── Hero ────────────────────────────────────────────────────────────────── */
 
 .hero {
@@ -149,7 +358,7 @@ a:focus-visible,
   grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
   gap: clamp(2rem, 5vw, 4.5rem);
   align-items: center;
-  padding: clamp(3rem, 8vw, 7rem) var(--gutter) clamp(3rem, 7vw, 6rem);
+  padding: clamp(3rem, 8vw, 7rem) var(--edge) clamp(3rem, 7vw, 6rem);
 }
 
 .hero-text > * + * {
@@ -201,7 +410,9 @@ a:focus-visible,
   border: 1px solid var(--ink);
   color: var(--ink);
   background: transparent;
-  transition: background-color 0.15s ease, color 0.15s ease;
+  transition:
+    background-color 0.15s ease,
+    color 0.15s ease;
 }
 
 .btn:hover {
@@ -216,7 +427,7 @@ a:focus-visible,
 .btn-primary:hover {
   background: var(--trace);
   border-color: var(--trace);
-  color: #fff;
+  color: var(--on-trace);
 }
 
 /* ── Event display ───────────────────────────────────────────────────────── */
@@ -242,7 +453,7 @@ a:focus-visible,
 
 .ed-noise circle {
   fill: var(--graphite);
-  opacity: 0.28;
+  opacity: var(--noise);
 }
 
 .ed-track {
@@ -294,10 +505,10 @@ a:focus-visible,
   }
 }
 
-/* Le bruit se pose à 0.28, pas à 1. */
+/* Le bruit se pose à --noise, pas à 1. */
 @keyframes ed-appear-noise {
   to {
-    opacity: 0.28;
+    opacity: var(--noise);
   }
 }
 
@@ -326,33 +537,75 @@ a:focus-visible,
   }
 
   /* Le vertex d'abord, puis chaque trace, puis son étiquette. */
-  .ed-rings circle:nth-child(1) { animation-delay: 0.05s; }
-  .ed-rings circle:nth-child(2) { animation-delay: 0.1s; }
-  .ed-rings circle:nth-child(3) { animation-delay: 0.15s; }
-  .ed-vertex circle { animation-delay: 0.1s; }
+  .ed-rings circle:nth-child(1) {
+    animation-delay: 0.05s;
+  }
+  .ed-rings circle:nth-child(2) {
+    animation-delay: 0.1s;
+  }
+  .ed-rings circle:nth-child(3) {
+    animation-delay: 0.15s;
+  }
+  .ed-vertex circle {
+    animation-delay: 0.1s;
+  }
 
-  .ed-track:nth-child(1) { animation-delay: 0.3s; }
-  .ed-track:nth-child(2) { animation-delay: 0.38s; }
-  .ed-track:nth-child(3) { animation-delay: 0.46s; }
-  .ed-track:nth-child(4) { animation-delay: 0.54s; }
-  .ed-track:nth-child(5) { animation-delay: 0.62s; }
-  .ed-track:nth-child(6) { animation-delay: 0.7s; }
+  .ed-track:nth-child(1) {
+    animation-delay: 0.3s;
+  }
+  .ed-track:nth-child(2) {
+    animation-delay: 0.38s;
+  }
+  .ed-track:nth-child(3) {
+    animation-delay: 0.46s;
+  }
+  .ed-track:nth-child(4) {
+    animation-delay: 0.54s;
+  }
+  .ed-track:nth-child(5) {
+    animation-delay: 0.62s;
+  }
+  .ed-track:nth-child(6) {
+    animation-delay: 0.7s;
+  }
 
-  .ed-hits circle:nth-child(1), .ed-labels text:nth-child(1) { animation-delay: 1.05s; }
-  .ed-hits circle:nth-child(2), .ed-labels text:nth-child(2) { animation-delay: 1.13s; }
-  .ed-hits circle:nth-child(3), .ed-labels text:nth-child(3) { animation-delay: 1.21s; }
-  .ed-hits circle:nth-child(4), .ed-labels text:nth-child(4) { animation-delay: 1.29s; }
-  .ed-hits circle:nth-child(5), .ed-labels text:nth-child(5) { animation-delay: 1.37s; }
-  .ed-hits circle:nth-child(6), .ed-labels text:nth-child(6) { animation-delay: 1.45s; }
+  .ed-hits circle:nth-child(1),
+  .ed-labels text:nth-child(1) {
+    animation-delay: 1.05s;
+  }
+  .ed-hits circle:nth-child(2),
+  .ed-labels text:nth-child(2) {
+    animation-delay: 1.13s;
+  }
+  .ed-hits circle:nth-child(3),
+  .ed-labels text:nth-child(3) {
+    animation-delay: 1.21s;
+  }
+  .ed-hits circle:nth-child(4),
+  .ed-labels text:nth-child(4) {
+    animation-delay: 1.29s;
+  }
+  .ed-hits circle:nth-child(5),
+  .ed-labels text:nth-child(5) {
+    animation-delay: 1.37s;
+  }
+  .ed-hits circle:nth-child(6),
+  .ed-labels text:nth-child(6) {
+    animation-delay: 1.45s;
+  }
 
-  .ed-noise circle:nth-child(odd) { animation-delay: 1.5s; }
-  .ed-noise circle:nth-child(even) { animation-delay: 1.65s; }
+  .ed-noise circle:nth-child(odd) {
+    animation-delay: 1.5s;
+  }
+  .ed-noise circle:nth-child(even) {
+    animation-delay: 1.65s;
+  }
 }
 
 /* ── Sections ────────────────────────────────────────────────────────────── */
 
 .section {
-  padding: clamp(3rem, 6vw, 5.5rem) var(--gutter);
+  padding: clamp(3rem, 6vw, 5.5rem) var(--edge);
   border-top: var(--rule);
 }
 
@@ -512,7 +765,7 @@ a:focus-visible,
 
 .axis-origin::before {
   background: var(--event); /* usage 2/2 : le point de départ */
-  box-shadow: 0 0 0 4px color-mix(in srgb, var(--event) 18%, transparent);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--event) var(--halo), transparent);
 }
 
 .axis-year {
@@ -556,7 +809,7 @@ a:focus-visible,
   flex-wrap: wrap;
   gap: 0.5rem 2rem;
   justify-content: space-between;
-  padding: 2rem var(--gutter) 3rem;
+  padding: 2rem var(--edge) 3rem;
   border-top: var(--rule);
   font: 400 0.8125rem/1.5 var(--mono);
   color: var(--graphite);
@@ -594,14 +847,6 @@ a:focus-visible,
     grid-template-columns: minmax(0, 1fr);
     gap: 0.5rem;
     padding-left: 1.5rem;
-  }
-
-  .masthead {
-    gap: 0.875rem;
-  }
-
-  .masthead-nav {
-    gap: 1.125rem;
   }
 
   .btn {
