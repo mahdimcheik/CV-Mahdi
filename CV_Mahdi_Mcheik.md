@@ -31,6 +31,13 @@ Développeur full stack spécialisé dans la conception d’API REST hautes perf
   - Développement en **.NET 8, Angular 20 et Postgres**
   - Déploiement : serveur local via Docker et GitHub Actions, Pipeline CD en place, CI prévu
   - Fonctionnalités : gestion des utilisateurs, sécurité, réservation, paiement via Stripe Connect, génération automatisée des factures, gestion des litiges.
+- #### <span class="sub-section">🔬 Doctorant – _Laboratoire Ondes et Matière d'Aquitaine (LOMA), Université de Bordeaux_ (2014 – 2018)</span> thèse pas soutenue.
+  - Publication scientifique : <a class="link" href="https://www.worldscientific.com/doi/10.1142/9789813202740_0014">1D Cahn-Hilliard Dynamics: Transition Modes and Stability Criteria</a>
+  - Publication scientifique : <a class="link" href="https://hal.science/hal-02461868v1">Instabilities and pattern formation in a generalized Cahn-Hilliard model with 2+1 components</a>
+- #### <span class="sub-section">🍽 Serveur / Barman / Cuisinier – _Restaurant Del Arte, Bordeaux Bastide_ (2016 – 2023)</span>
+  - Serveur, temps partiel (2016 – 2018)
+  - Serveur / Barman, temps complet (2018 – 2022)
+  - Cuisinier (2023)
 
 ### <span class="section">🎓 Formation</span>
 
