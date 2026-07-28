@@ -4,7 +4,7 @@
  Mahdi Mcheik, Serveur / Barman polyvalent
 </h2>
 
-📍 Bordeaux, France | ✉️ mahdi.mcheik@hotmail.fr | &#128241; 06 50 31 77 83 | <a class="link" href="https://github.com/mahdimcheik">github/mahdimcheik</a>
+📍 Bordeaux, Libourne | ✉️ mahdi.mcheik@hotmail.fr | &#128241; 06 50 31 77 83
 
 </div>
 
