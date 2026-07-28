@@ -31,6 +31,21 @@ Développeur full stack spécialisé dans la conception d’API REST hautes perf
   - Développement en **.NET 8, Angular 20 et Postgres**
   - Déploiement : serveur local via Docker et GitHub Actions, Pipeline CD en place, CI prévu
   - Fonctionnalités : gestion des utilisateurs, sécurité, réservation, paiement via Stripe Connect, génération automatisée des factures, gestion des litiges.
+- #### <span class="sub-section">🌐 Développeur Fullstack <a class="link" href="https://accompagnement-administratif.fr">accompagnement-administratif.fr</a></span>
+  Plateforme d'**accompagnement administratif** pour les personnes étrangères : constitution et suivi des dossiers (titre de séjour, visa, naturalisation, documents officiels), 100% démarches et suivi ligne.
+  - Développement en **.NET 10, Angular 21 et Postgres**
+  - Hébergement **OVH**, nom de domaine **Hostinger**, boîte email professionnelle
+- #### <span class="sub-section">💻 Développeur Fullstack <a class="link" href="https://mypanel.press">mypanel.press</a></span>
+  **Site vitrine dynamique** : contenu et pages administrables depuis un back-office.
+  - Développement en **.NET 10 et Angular 21**
+  - Hébergement sur **VPS local** via **Docker**
+- #### <span class="sub-section">🔬 Doctorant – _Laboratoire Ondes et Matière d'Aquitaine (LOMA), Université de Bordeaux_ (2014 – 2018)</span> thèse pas soutenue.
+  - Publication scientifique : <a class="link" href="https://www.worldscientific.com/doi/10.1142/9789813202740_0014">1D Cahn-Hilliard Dynamics: Transition Modes and Stability Criteria</a>
+  - Publication scientifique : <a class="link" href="https://hal.science/hal-02461868v1">Instabilities and pattern formation in a generalized Cahn-Hilliard model with 2+1 components</a>
+- #### <span class="sub-section">🍽 Serveur / Barman / Cuisinier – _Restaurant Del Arte, Bordeaux Bastide_ (2016 – 2023)</span>
+  - Serveur, temps partiel (2016 – 2018)
+  - Serveur / Barman, temps complet (2018 – 2022)
+  - Cuisinier (2023)
 
 ### <span class="section">🎓 Formation</span>
 
