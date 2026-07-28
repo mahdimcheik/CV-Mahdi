@@ -4,7 +4,7 @@
  Mahdi Mcheik, Serveur / Barman polyvalent
 </h2>
 
-📍 Bordeaux, Libourne | ✉️ mahdi.mcheik@hotmail.fr | &#128241; 06 50 31 77 83
+📍 Bordeaux, Libourne, Jonzac | ✉️ mahdi.mcheik@hotmail.fr | &#128241; 06 50 31 77 83
 
 </div>
 
