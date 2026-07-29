@@ -1,10 +1,10 @@
 <div style="text-align:center">
 
 <h2 style="text-align:center">
- Mahdi Mcheik, Développeur Fullstack
+ <a class="link" href="https://mahdi-mcheik.fr">Mahdi Mcheik</a>, Développeur Fullstack
 </h2>
 
-📍 Bordeaux, France | ✉️ mahdi.mcheik@hotmail.fr | &#128241; 06 50 31 77 83 | <a class="link" href="https://github.com/mahdimcheik">github/mahdimcheik</a>
+📍 Bordeaux, France | ✉️ mahdi.mcheik@hotmail.fr | &#128241; 06 50 31 77 83 | <a class="link" href="https://github.com/mahdimcheik">github/mahdimcheik</a> | <a class="link" href="https://mahdi-mcheik.fr">mahdi-mcheik.fr</a> |
 
 </div>
 
