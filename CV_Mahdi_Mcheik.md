@@ -34,9 +34,9 @@ Développeur full stack spécialisé dans la conception d’API REST hautes perf
 - #### <span class="sub-section"> Développeur Fullstack <a class="link" href="https://accompagnement-administratif.fr">accompagnement-administratif.fr</a></span>
   Plateforme d'**accompagnement administratif** pour les personnes étrangères : constitution et suivi des dossiers (titre de séjour, visa, naturalisation, documents officiels), 100% démarches et suivi ligne.
   - Développement en **.NET 10, Angular 21 et Postgres**
-  - Hébergement **OVH**, nom de domaine **Hostinger**, boîte email professionnelle
+  - Hébergement **OVH**, nom de domaine **Hostinger**, boîte mail professionnelle
 - #### <span class="sub-section"> Développeur Fullstack <a class="link" href="https://mypanel.press">mypanel.press</a></span>
-  **Site vitrine dynamique** : contenu et pages administrables depuis un back-office.
+  **Site dynamique** : contenu et pages administrables depuis un back-office.
   - Développement en **.NET 10 et Angular 21**
   - Hébergement sur **VPS local** via **Docker**
 - #### <span class="sub-section"> Doctorant – _Laboratoire Ondes et Matière d'Aquitaine (LOMA), Université de Bordeaux_ (2014 – 2018)</span> thèse pas soutenue.
