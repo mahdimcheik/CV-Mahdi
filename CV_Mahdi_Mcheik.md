@@ -12,7 +12,7 @@ Développeur full stack (**.NET / Angular**) à la recherche d'un **stage d'imme
 
 ### <span class="section"> Compétences</span>
 
-- **DevOps / Déploiement** : Docker, GitHub Actions (CI/CD), hébergement VPS et OVH, gestion de noms de domaine et DNS, Git
+- **DevOps / Déploiement** : Docker, GitHub Actions (CI/CD), tests de charge (k6), hébergement VPS et OVH, OVH Object Storage, gestion de noms de domaine et DNS, Git
 - **Langages** : C#, TypeScript, SQL, Java
 - **Frameworks / Front & Back** : .NET 6-10 (Web API), .NET WPF, Angular 16-21, Express, React
 - **Bases de données** : SQL Server, PostgreSQL, MySQL
@@ -28,7 +28,7 @@ Développeur full stack (**.NET / Angular**) à la recherche d'un **stage d'imme
 
 - #### <span class="sub-section"> Développeur Fullstack & déploiement – <a class="link" href="https://bonprof.fr">bonprof.fr</a> (projet personnel en développement actif)</span>
   Plateforme marketplace mettant en relation des **élèves** et des **profs** : réservation de créneaux, paiement Stripe, versement différé via Stripe Connect et gestion des litiges.
-  - **Déploiement** : applications conteneurisées avec **Docker** sur serveur OVH, **pipeline CD GitHub Actions** en place, CI (tests automatisés), Test de charge K7, Backup et stoquage sur OVH object storage
+  - **Déploiement** : applications conteneurisées avec **Docker** sur serveur **OVH**, **pipeline CI/CD GitHub Actions** (tests automatisés), tests de charge avec **k6**, sauvegardes sur **OVH Object Storage**
   - Développement en **.NET 8, Angular 20 et PostgreSQL**
   - Fonctionnalités : gestion des utilisateurs, sécurité, réservation, paiement, génération automatisée des factures
 - #### <span class="sub-section"> Développeur Fullstack & déploiement – <a class="link" href="https://accompagnement-administratif.fr">accompagnement-administratif.fr</a></span>
